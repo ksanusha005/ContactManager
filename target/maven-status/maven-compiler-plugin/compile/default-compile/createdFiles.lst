@@ -1,0 +1,4 @@
+com\contactmanager\util\ValidationUtil.class
+com\contactmanager\servlet\AddContactServlet.class
+com\contactmanager\servlet\ContactServlet.class
+com\contactmanager\model\Contact.class
